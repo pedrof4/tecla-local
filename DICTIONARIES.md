@@ -1,0 +1,7 @@
+# Dicionários distribuídos
+
+Os arquivos `app/src/main/assets/words-*.dict` são adaptações das listas de frequência de 2018 de Hermit Dave e colaboradores (FrequencyWords), derivadas do corpus OpenSubtitles2018. As listas adaptadas são distribuídas sob CC BY-SA 4.0. A licença se aplica aos dados dos dicionários, independentemente do código que os lê. [FrequencyWords e atribuição](https://github.com/hermitdave/FrequencyWords/tree/525f9b560de45753a5ea01069454e72e9aa541c6) · [OpenSubtitles2018](https://opus.nlpl.eu/OpenSubtitles-v2018.php) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+A adaptação normaliza Unicode e apóstrofos, filtra tokens por idioma, consolida variantes, retém as 12 mil entradas mais frequentes e acrescenta palavras essenciais selecionadas. O resultado tem 12.002 entradas em português e 12.004 em inglês. Os arquivos `.dict` contêm TSV compactado com gzip. `next-*.tsv` contém listas de palavras seguintes selecionadas para cada idioma.
+
+Para reproduzir os arquivos compactados, baixe as duas listas de origem e execute `python3 tools/generate_dictionaries.py pt_50k.txt en_50k.txt`. [Origem PT](https://raw.githubusercontent.com/hermitdave/FrequencyWords/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/pt/pt_50k.txt) · [Origem EN](https://raw.githubusercontent.com/hermitdave/FrequencyWords/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/en/en_50k.txt)

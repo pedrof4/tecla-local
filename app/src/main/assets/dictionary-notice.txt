@@ -1,0 +1,7 @@
+words-pt.dict and words-en.dict
+Adapted from FrequencyWords 2018 by Hermit Dave and contributors:
+https://github.com/hermitdave/FrequencyWords/tree/525f9b560de45753a5ea01069454e72e9aa541c6
+Source corpus: https://opus.nlpl.eu/OpenSubtitles-v2018.php
+Licensed as CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Unicode/apostrophe normalization, language-dependent filtering,
+deduplication, truncation to frequent tokens and addition of essential terms.
